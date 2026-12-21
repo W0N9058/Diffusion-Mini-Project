@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://huggingface.co/lllyasviel/control_v11p_sd15_openpose/resolve/9ae9f970358db89e211b87c915f9535c6686d5ba/config.json",
+    "path": "cn/config.json",
+    "digest": "6736bd4bec100e5984302d7d2c6cf82782ee4d42"
+  },
+  {
+    "url": "https://huggingface.co/lllyasviel/control_v11p_sd15_openpose/resolve/9ae9f970358db89e211b87c915f9535c6686d5ba/diffusion_pytorch_model.fp16.safetensors",
+    "path": "cn/diffusion_pytorch_model.fp16.safetensors",
+    "digest": "b25b1125e870275550b2a7de289056cb3c236c01c293bd5ba883657b1c006e3e"
+  },
+  {
+    "url": "https://download.openmmlab.com/mmpose/v1/body_2d_keypoint/topdown_heatmap/coco/td-hm_hrnet-w32_8xb64-210e_coco-256x192-81c58e40_20220909.pth",
+    "path": "hrnet.pth",
+    "digest": "81c58e403a1ba13a741eb02ba790b5b78bff2a45a9390feebf875f43b8502c8f"
+  },
+  {
+    "url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "path": "keypoint.pth",
+    "digest": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/HRNet/HRNet-Human-Pose-Estimation/master/lib/models/pose_hrnet.py",
+    "path": "pose_hrnet.py",
+    "digest": "7fe2b84f22ce68b9dd02b41820cd748ef5a5127ff21d3323d7575abf8c768fe2"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/feature_extractor/preprocessor_config.json",
+    "path": "sd/feature_extractor/preprocessor_config.json",
+    "digest": "5294955ff7801083f720b34b55d0f1f51313c5c5"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/model_index.json",
+    "path": "sd/model_index.json",
+    "digest": "daf7e2e2dfc64fb437a2b44525667111b00cb9fc"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/safety_checker/config.json",
+    "path": "sd/safety_checker/config.json",
+    "digest": "5dbd88952e7e521aa665e5052e6db7def3641d03"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/safety_checker/model.fp16.safetensors",
+    "path": "sd/safety_checker/model.fp16.safetensors",
+    "digest": "08902f19b1cfebd7c989f152fc0507bef6898c706a91d666509383122324b511"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/scheduler/scheduler_config.json",
+    "path": "sd/scheduler/scheduler_config.json",
+    "digest": "82d05b0e688d7ea94675678646c427907419346e"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/text_encoder/config.json",
+    "path": "sd/text_encoder/config.json",
+    "digest": "4d3e873ab5086ad989f407abd50fdce66db8d657"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/text_encoder/model.fp16.safetensors",
+    "path": "sd/text_encoder/model.fp16.safetensors",
+    "digest": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/tokenizer/merges.txt",
+    "path": "sd/tokenizer/merges.txt",
+    "digest": "76e821f1b6f0a9709293c3b6b51ed90980b3166b"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/tokenizer/special_tokens_map.json",
+    "path": "sd/tokenizer/special_tokens_map.json",
+    "digest": "2c2130b544c0c5a72d5d00da071ba130a9800fb2"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/tokenizer/tokenizer_config.json",
+    "path": "sd/tokenizer/tokenizer_config.json",
+    "digest": "5ba7bf706515bc60487ad0e1816b4929b82542d6"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/tokenizer/vocab.json",
+    "path": "sd/tokenizer/vocab.json",
+    "digest": "469be27c5c010538f845f518c4f5e8574c78f7c8"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/unet/config.json",
+    "path": "sd/unet/config.json",
+    "digest": "1a02ee8abc93e840ffbcb2d68b66ccbcb74b3ab3"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/unet/diffusion_pytorch_model.fp16.safetensors",
+    "path": "sd/unet/diffusion_pytorch_model.fp16.safetensors",
+    "digest": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/vae/config.json",
+    "path": "sd/vae/config.json",
+    "digest": "55d78924fee13e4220f24320127c5f16284e13b9"
+  },
+  {
+    "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/vae/diffusion_pytorch_model.fp16.safetensors",
+    "path": "sd/vae/diffusion_pytorch_model.fp16.safetensors",
+    "digest": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+  }
+]

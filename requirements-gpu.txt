@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+# PyTorch wheels used the CUDA 12.8 index. Runtime was Python 3.11.15.
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+transformers==4.57.6
+diffusers==0.35.2
+accelerate==1.10.1
+numpy==1.26.0
+Pillow==11.3.0
+scipy==1.15.3
+safetensors==0.8.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+importlib-metadata==8.7.0
+zipp==3.23.0

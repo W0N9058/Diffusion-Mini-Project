@@ -1,0 +1,47 @@
+{
+  "experiment": "Exp 2 · single pose AM · main",
+  "selection": "bfe97d65f3e2ace80fcd10da7c1bc3cedc321e90dc437b5c6b31b8a331824fbc",
+  "seed_master": 2026122080,
+  "train_seed_lower": 10000000,
+  "train_seed_upper": 2010000000,
+  "monitor_seed_start": 61000,
+  "monitor_seed_count": 20,
+  "checkpoint_steps": [
+    0,
+    50,
+    100,
+    200,
+    500
+  ],
+  "batch": 1,
+  "updates": 500,
+  "max_attempts": 5000,
+  "lr": 1e-05,
+  "grad_clip": 1.0,
+  "weight_decay": 0.0,
+  "reward_scale": 5.0,
+  "n_steps": 30,
+  "n_loss_times": 4,
+  "cfg": 7.5,
+  "control_scale": 1.0,
+  "prompt": "a realistic photograph of one person",
+  "width": 512,
+  "height": 512,
+  "sampler": "EM VP, eq 220 including last innovation",
+  "monitor_sampler": "PNDM, Exp1 native FP16 batch 5",
+  "device": "cuda",
+  "precision": "FP16 U-Net and ControlNet trunk, FP32 zero conv master parameters, VAE, HRNet and trajectory",
+  "gate": {
+    "person": 0.8,
+    "cross": 5.0,
+    "flip": 5.0,
+    "jitter": 5.0
+  },
+  "poses": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+  ]
+}
